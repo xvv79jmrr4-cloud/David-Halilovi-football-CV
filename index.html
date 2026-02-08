@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Halilović - Football CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 210mm; /* A4 širina */
+            min-height: 297mm;
+            background: white;
+            display: flex;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* LIJEVA STRANA */
+        .sidebar {
+            width: 35%;
+            background-color: #e0e0e0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .location-info {
+            font-size: 14px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .position-box {
+            width: 100%;
+            border-top: 2px solid #333;
+            margin-top: 20px;
+            padding-top: 10px;
+        }
+
+        .pitch-graphic {
+            width: 100%;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .player-desc {
+            font-style: italic;
+            font-size: 13px;
+            margin-top: 20px;
+            padding: 10px;
+            background: rgba(255,255,255,0.5);
+            border-radius: 5px;
+        }
+
+        /* DESNA STRANA */
+        .main-content {
+            width: 65%;
+            padding: 50px 40px;
+        }
+
+        h1 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            font-size: 32px;
+        }
+
+        .section-title {
+            background-color: #333;
+            color: white;
+            padding: 5px 15px;
+            display: inline-block;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .info-item b {
+            display: block;
+            text-transform: uppercase;
+            font-size: 11px;
+            color: #777;
+        }
+
+        .additional-info {
+            margin-top: 10px;
+        }
+
+        .category {
+            margin-bottom: 15px;
+        }
+
+        .category b {
+            color: #2c3e50;
+            font-size: 15px;
+        }
+
+        .category p {
+            margin: 5px 0;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+
+        .link {
+            color: #0044cc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Print styling */
+        @media print {
+            body { background: none; }
+            .container { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="sidebar">
+        <img src=mojaslika.PNG alt="David Halilović" class="profile-img">
+        
+        <div class="location-info">
+            🇭🇷 Croatia<br>
+            📍 Zagreb
+        </div>
+
+        <div class="position-box">
+            <b>POSITION</b><br>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Soccer_field_empty.svg/600px-Soccer_field_empty.svg.png" alt="Pitch" class="pitch-graphic">
+            <p><b>LW / RW</b></p>
+        </div>
+
+        <div class="player-desc">
+            "Fast and agile winger who excels in 1v1 situations. A decisive player with great off-the-ball movement, high work rate, and a strong team-oriented mentality."
+        </div>
+    </div>
+
+    <div class="main-content">
+        <h1>David Halilović</h1>
+        
+        <div class="section-title">PLAYER'S INFO</div>
+        <div class="info-grid">
+            <div class="info-item"><b>Full Name</b> David Halilović</div>
+            <div class="info-item"><b>Position(s)</b> LW / RW</div>
+            <div class="info-item"><b>Strong Foot</b> Right</div>
+            <div class="info-item"><b>DOB</b> May 10, 2004</div>
+            <div class="info-item"><b>Height / Weight</b> 165 cm / 62 kg</div>
+            <div class="info-item"><b>HNS Profile</b> <a href="https://semafor.hns.family/igraci/1186051/david-halilovic/" class="link" target="_blank">View Profile</a></div>
+            <div class="info-item"><b>Highlight Video</b> <a href="https://youtube.com/shorts/3N9bQY9X7d4?si=J8hhZcwx2zLwwGFR" class="link" target="_blank">Watch Here</a></div>
+        </div>
+
+        <div class="section-title">ADDITIONAL INFO</div>
+        
+        <div class="additional-info">
+            <div class="category">
+                <b>Technical</b>
+                <p>Excellent ball control at speed, confident dribbler, accurate crossing and finishing.</p>
+            </div>
+            
+            <div class="category">
+                <b>Tactical</b>
+                <p>Understands wide positioning, makes intelligent runs, quick transition specialist.</p>
+            </div>
+
+            <div class="category">
+                <b>Physical</b>
+                <p>Explosive acceleration, high top speed, excellent agility and balance.</p>
+            </div>
+
+            <div class="category">
+                <b>Psycho/Social</b>
+                <p>Team leader, confidence booster, highly communicative and social. Great at motivating the team.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
